@@ -1,0 +1,39 @@
+{
+  "name": "@membrane/api",
+  "version": "0.0.1",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix",
+    "clean": "rm -rf dist .turbo"
+  },
+  "dependencies": {
+    "@membrane/db": "workspace:*",
+    "@membrane/uap": "workspace:*",
+    "@neondatabase/serverless": "^0.10.0",
+    "@trpc/server": "^11.0.0",
+    "drizzle-orm": "^0.39.0",
+    "hono": "^4.6.0",
+    "superjson": "^2.2.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@membrane/eslint-config": "workspace:*",
+    "@membrane/typescript-config": "workspace:*",
+    "eslint": "^8.57.0",
+    "typescript": "^5.7.2"
+  }
+}

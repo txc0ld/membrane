@@ -1,0 +1,83 @@
+/**
+ * Universal Agent Protocol (UAP) Package
+ *
+ * The standard contract between The Membrane and any agent.
+ *
+ * @module @membrane/uap
+ */
+
+// Core types
+export {
+  UAP_VERSION,
+  PERMISSION_SCOPES,
+  type PermissionScope,
+  type RiskLevel,
+  type AgentProvider,
+  type AgentPricing,
+  type UIHints,
+  type AgentCapability,
+  type AgentAuthentication,
+  type AgentEndpoints,
+  type AgentRateLimits,
+  type AgentCompliance,
+  type AgentManifest,
+  type VerificationTier,
+  type ArtifactReference,
+  type UserContext,
+  type ConversationMessage,
+  type RequestContext,
+  type CallbackConfig,
+  type UAPRequest,
+  type UsageMetrics,
+  type UAPEventType,
+  type ProgressEvent,
+  type PartialEvent,
+  type CompleteEvent,
+  type ErrorEvent,
+  type UAPEvent,
+  type ErrorCategory,
+  type ErrorSource,
+  type UAPError,
+  type UAPResponse,
+  type UAPFailureResponse,
+  type GrantType,
+  type ApprovalLevel,
+  type PermissionGrant,
+  type AgentHandoff,
+} from './types.js';
+
+// Validation schemas
+export {
+  permissionScopeSchema,
+  riskLevelSchema,
+  agentProviderSchema,
+  agentPricingSchema,
+  uiHintsSchema,
+  agentCapabilitySchema,
+  agentAuthenticationSchema,
+  agentEndpointsSchema,
+  agentRateLimitsSchema,
+  agentComplianceSchema,
+  agentManifestSchema,
+  artifactReferenceSchema,
+  userContextSchema,
+  conversationMessageSchema,
+  requestContextSchema,
+  callbackConfigSchema,
+  uapRequestSchema,
+  usageMetricsSchema,
+  uapErrorSchema,
+  progressEventSchema,
+  partialEventSchema,
+  completeEventSchema,
+  errorEventSchema,
+  uapEventSchema,
+  uapResponseSchema,
+  uapFailureResponseSchema,
+  grantTypeSchema,
+  approvalLevelSchema,
+  verificationTierSchema,
+  type AgentManifestInput,
+  type UAPRequestInput,
+  type UAPEventInput,
+} from './schemas.js';

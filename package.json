@@ -1,0 +1,32 @@
+{
+  "name": "membrane",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "dev:web": "turbo dev --filter=@membrane/web",
+    "lint": "turbo lint",
+    "lint:fix": "turbo lint:fix",
+    "typecheck": "turbo typecheck",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "clean": "turbo clean && rm -rf node_modules",
+    "test": "turbo test",
+    "test:coverage": "turbo test:coverage",
+    "db:generate": "pnpm --filter @membrane/db db:generate",
+    "db:push": "pnpm --filter @membrane/db db:push",
+    "db:migrate": "pnpm --filter @membrane/db db:migrate",
+    "db:studio": "pnpm --filter @membrane/db db:studio"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "prettier": "^3.4.2",
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  }
+}
